@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Zone | Play Awesome Games</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=Outfit:wght@800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-icon">🕹️</span> GAMING<span class="text-glow">ZONE</span>
+        </div>
+        <nav class="main-nav">
+            <a href="#hero">Home</a>
+            <a href="#sports">Ping Pong</a>
+            <a href="#adventure">Dungeon</a>
+            <a href="#racing">Highway</a>
+            <a href="#fighting">Brawl</a>
+            <a href="#shooter">Galaxy</a>
+            <a href="#breaker">Breaker</a>
+            <a href="#survival">Survival</a>
+            <a href="#snake">Viper</a>
+            <a href="#flappy">Sky Jet</a>
+            <a href="#tetris">Stacker</a>
+            <a href="#airhockey">Air Hockey</a>
+            <a href="#sniper">Sniper</a>
+            <a href="#mines">Mines</a>
+            <a href="#memory">Memory</a>
+            <a href="#rpg">Coming Soon</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1>Welcome to the Ultimate <br><span class="text-glow">Gaming Experience</span></h1>
+                <p>14 playable HTML5 games built with realistic lighting, physics, sound effects, and saved high scores. Pick any game below to jump right in!</p>
+                <a href="#sports" class="cta-button">Explore 14 Games ↓</a>
+                <div class="hero-quick-grid">
+                    <a href="#sports" class="quick-pill">🏓 Ping Pong</a>
+                    <a href="#adventure" class="quick-pill">🏰 Dungeon</a>
+                    <a href="#racing" class="quick-pill">🏎️ Highway</a>
+                    <a href="#fighting" class="quick-pill">⚔️ Arena Brawl</a>
+                    <a href="#shooter" class="quick-pill">🚀 Galaxy Strike</a>
+                    <a href="#breaker" class="quick-pill">🧱 Core Breaker</a>
+                    <a href="#survival" class="quick-pill">🔦 Outbreak</a>
+                    <a href="#snake" class="quick-pill">🐍 Viper Arena</a>
+                    <a href="#flappy" class="quick-pill">✈️ Sky Jet</a>
+                    <a href="#tetris" class="quick-pill">🟦 Cyber Stacker</a>
+                    <a href="#airhockey" class="quick-pill">🏒 Air Hockey</a>
+                    <a href="#sniper" class="quick-pill">🎯 Cyber Sniper</a>
+                    <a href="#mines" class="quick-pill">💣 Minesweeper</a>
+                    <a href="#memory" class="quick-pill">🔐 Vault Memory</a>
+                </div>
+            </div>
+            <div class="hero-bg"></div>
+        </section>
+
+        <!-- Game 1: Sports -->
+        <section id="sports" class="game-section theme-neon" data-game="sports">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Sports / Arcade</span>
+                    <h2>Neon Ping Pong</h2>
+                    <p class="game-desc">Experience classic retro ping pong supercharged with a neon cyber-arena, dynamic ball trails, power-up orbs (Expand, Fireball, Multi-Ball), 3 AI tiers, and 2-Player local mode! First to 7 points wins.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Arcade Sports (1P / 2P)</div>
+                        <div class="spec"><strong>Controls:</strong> W/S or ↑/↓ (2P: Arrows), Space</div>
+                        <div class="spec"><strong>Features:</strong> Power-ups, Combos, 3 AI Levels</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-sports">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('sports')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-sports">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=800&auto=format&fit=crop" alt="Neon Ping Pong Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 2: Adventure -->
+        <section id="adventure" class="game-section theme-dungeon reversed" data-game="adventure">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Adventure / Roguelite Maze</span>
+                    <h2>Dungeon Coin Collector</h2>
+                    <p class="game-desc">Explore procedurally generated connected dungeon floors! Collect golden coins to unlock the exit portal, grab Speed Boots, Holy Shields &amp; Coin Magnets, and outsmart patrolling slimes and chasing skulls.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Top-Down Dungeon</div>
+                        <div class="spec"><strong>Controls:</strong> Arrow Keys / WASD</div>
+                        <div class="spec"><strong>Features:</strong> Portals, 3 Hearts, Power-ups</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-adventure">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('adventure')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-adventure">
+                    <img src="https://images.unsplash.com/photo-1605806616949-1e87b487cb2a?q=80&w=800&auto=format&fit=crop" alt="Dungeon Coin Collector Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 3: Racing -->
+        <section id="racing" class="game-section theme-racing" data-game="racing">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">High Speed Racing</span>
+                    <h2>Highway Dodge</h2>
+                    <p class="game-desc">Tear down an endless 4-lane synthwave highway! Weave through traffic for Near-Miss combos, grab Shield &amp; Nitro cells, and ignite Nitro Boost to smash straight through oncoming cars.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Synthwave Endless Racer</div>
+                        <div class="spec"><strong>Controls:</strong> WASD / Arrows + Space (Nitro)</div>
+                        <div class="spec"><strong>Features:</strong> Nitro Smash, Shields, Near-Miss</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-racing">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('racing')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-racing">
+                    <img src="https://images.unsplash.com/photo-1511516171890-281b3bcfce9f?q=80&w=800&auto=format&fit=crop" alt="Highway Dodge Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 4: Fighting -->
+        <section id="fighting" class="game-section theme-brawl reversed" data-game="fighting">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Combat / 1v1 Cyber Duel</span>
+                    <h2>Arena Brawl</h2>
+                    <p class="game-desc">Step into the neon rooftop arena for a Best-of-3 duel! Chain 3-hit combos, jump-slash, block incoming strikes, dash through danger, and unleash devastating Energy Waves when your meter is charged.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> 1v1 Cyber Arena Fighter</div>
+                        <div class="spec"><strong>Controls:</strong> A/D Move, W Jump, S Block, Space Slash, E Special, Shift Dash</div>
+                        <div class="spec"><strong>Features:</strong> Best-of-3, Combos, Energy Wave</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-fighting">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('fighting')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-fighting">
+                    <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?q=80&w=800&auto=format&fit=crop" alt="Arena Brawl Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 5: Space Shooter -->
+        <section id="shooter" class="game-section theme-shooter" data-game="shooter">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Space Combat / Arcade</span>
+                    <h2>Galaxy Strike</h2>
+                    <p class="game-desc">Pilot a heavily armed starfighter through asteroid belts and hostile interceptor squadrons! Fire twin plasma cannons, unleash EMP shockwaves, collect weapon upgrades, and defeat massive Dreadnought bosses.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Deep-Space Shooter</div>
+                        <div class="spec"><strong>Controls:</strong> WASD/Mouse, Space Fire, E EMP, F Auto</div>
+                        <div class="spec"><strong>Features:</strong> Boss Waves, 3x Cannon, EMP</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-shooter">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('shooter')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-shooter">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop" alt="Galaxy Strike Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 6: Brick Breaker -->
+        <section id="breaker" class="game-section theme-breaker reversed" data-game="breaker">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Arcade Physics / Breaker</span>
+                    <h2>Cyber Core Breaker</h2>
+                    <p class="game-desc">Shatter reinforced steel armor, detonate explosive TNT blocks in chain reactions, and catch power-up capsules for Twin Lasers, Fireballs, and Multi-Ball mayhem with realistic metallic physics.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Physics Brick Breaker</div>
+                        <div class="spec"><strong>Controls:</strong> Mouse or A/D, Space/Click Launch</div>
+                        <div class="spec"><strong>Features:</strong> Lasers, TNT Chains, Multi-Ball</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-breaker">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('breaker')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-breaker">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=800&auto=format&fit=crop" alt="Cyber Core Breaker Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 7: Zombie Survival -->
+        <section id="survival" class="game-section theme-survival" data-game="survival">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Tactical Action / Survival</span>
+                    <h2>Outbreak Survival</h2>
+                    <p class="game-desc">Sweep your tactical flashlight across a dark concrete compound overrun by infected waves. Take cover behind crates, manage rifle reloads, unlock the 5-pellet shotgun, and clear swarms with frag grenades.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Top-Down Tactical Shooter</div>
+                        <div class="spec"><strong>Controls:</strong> WASD Move, Mouse Aim/Shoot, R Reload, G Grenade</div>
+                        <div class="spec"><strong>Features:</strong> Flashlight Cone, Shotgun, Grenades</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-survival">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('survival')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-survival">
+                    <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=800&auto=format&fit=crop" alt="Outbreak Survival Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 8: Snake -->
+        <section id="snake" class="game-section theme-snake reversed" data-game="snake">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Arcade / Classic Survival</span>
+                    <h2>Viper Arena</h2>
+                    <p class="game-desc">Slither across a textured jungle turf as a scaled viper! Devour glossy apples and golden bonus berries while dodging newly spawned rock hazards as your speed and length climb.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Arcade Snake</div>
+                        <div class="spec"><strong>Controls:</strong> WASD / Arrow Keys</div>
+                        <div class="spec"><strong>Features:</strong> Rocks, Gold Berries, Speed Scaling</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-snake">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('snake')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-snake">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=800&auto=format&fit=crop" alt="Viper Arena Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 9: Flappy Jet -->
+        <section id="flappy" class="game-section theme-flappy" data-game="flappy">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Flight / Reflex Runner</span>
+                    <h2>Sky Jet: Canyon Run</h2>
+                    <p class="game-desc">Soar through a sunset mountain canyon in a supersonic jet! Thread between steel bridge pillars with blinking warning beacons and fly through golden sky rings for bonus points.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Flight Reflex</div>
+                        <div class="spec"><strong>Controls:</strong> Space / W / ↑ / Click</div>
+                        <div class="spec"><strong>Features:</strong> Pitch Physics, Sky Rings</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-flappy">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('flappy')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-flappy">
+                    <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?q=80&w=800&auto=format&fit=crop" alt="Sky Jet Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 10: Tetris -->
+        <section id="tetris" class="game-section theme-tetris reversed" data-game="tetris">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Puzzle / Block Stacker</span>
+                    <h2>Cyber Stacker</h2>
+                    <p class="game-desc">Stack 3D-bevelled metallic blocks with precision! Features ghost landing guides, piece hold, wall-kick rotation, hard drops, and escalating speed levels.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Falling Block Puzzle</div>
+                        <div class="spec"><strong>Controls:</strong> ←/→ Move, ↑ Rotate, Space Drop, C Hold</div>
+                        <div class="spec"><strong>Features:</strong> Ghost Guide, Hold Slot, Levels</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-tetris">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('tetris')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-tetris">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800&auto=format&fit=crop" alt="Cyber Stacker Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 11: Air Hockey -->
+        <section id="airhockey" class="game-section theme-airhockey" data-game="airhockey">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Sports / Table Physics</span>
+                    <h2>Striker Air Hockey</h2>
+                    <p class="game-desc">Step up to the glossy ice-white air hockey rink! Slam the weighted puck with realistic elastic collision physics and momentum transfer against a fast AI striker. First to 7 wins.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Arcade Table Sports</div>
+                        <div class="spec"><strong>Controls:</strong> Mouse or WASD</div>
+                        <div class="spec"><strong>Features:</strong> 2D Elastic Physics, First to 7</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-airhockey">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('airhockey')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-airhockey">
+                    <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?q=80&w=800&auto=format&fit=crop" alt="Air Hockey Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 12: Cyber Sniper -->
+        <section id="sniper" class="game-section theme-sniper reversed" data-game="sniper">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Precision / Shooting Gallery</span>
+                    <h2>Cyber Sniper</h2>
+                    <p class="game-desc">Test your aim on a tactical concrete shooting range! Hit bullseyes and +3s golden targets to build your multiplier streak, reload your 8-round mag, and avoid hitting green SAFE decoys.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Precision Aim Shooter</div>
+                        <div class="spec"><strong>Controls:</strong> Mouse Aim &amp; Click, R Reload</div>
+                        <div class="spec"><strong>Features:</strong> Bullseye Bonus, Recoil, Decoys</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-sniper">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('sniper')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-sniper">
+                    <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?q=80&w=800&auto=format&fit=crop" alt="Cyber Sniper Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 13: Minesweeper -->
+        <section id="mines" class="game-section theme-mines" data-game="mines">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Strategy / Tactical Grid</span>
+                    <h2>Tactical Minesweeper</h2>
+                    <p class="game-desc">Sweep a 16x12 brushed-steel minefield of 26 hidden explosives. Deduce safe squares from adjacency numbers, plant warning flags, and clear the entire sector without triggering a blast.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Logic &amp; Strategy</div>
+                        <div class="spec"><strong>Controls:</strong> Left-Click Dig, Right-Click / F Flag</div>
+                        <div class="spec"><strong>Features:</strong> Safe First Click, Timer, Flag Mode</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-mines">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('mines')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-mines">
+                    <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?q=80&w=800&auto=format&fit=crop" alt="Minesweeper Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 14: Vault Memory -->
+        <section id="memory" class="game-section theme-memory reversed" data-game="memory">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Puzzle / Brain Training</span>
+                    <h2>Vault Memory</h2>
+                    <p class="game-desc">Crack a 2-stage titanium security vault! Flip 3D-animated cyber cards, chain consecutive match streaks for massive multipliers, and clear both 4x4 and 6x4 grids in record time.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Memory Puzzle</div>
+                        <div class="spec"><strong>Controls:</strong> Mouse Click</div>
+                        <div class="spec"><strong>Features:</strong> 2 Stages, Streak Multipliers</div>
+                        <div class="spec"><strong>Best Score:</strong> <span id="hs-memory">0</span></div>
+                    </div>
+
+                    <button class="play-btn" onclick="app.launchGame('memory')">▶ PLAY NOW</button>
+                </div>
+                
+                <div class="game-visual" id="visual-memory">
+                    <img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?q=80&w=800&auto=format&fit=crop" alt="Vault Memory Thumbnail" class="game-thumbnail">
+                    <!-- Canvas injects here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 5: RPG -->
+        <section id="rpg" class="game-section theme-cyber" data-game="rpg">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">RPG / Cyberpunk</span>
+                    <h2>Cybernetic Soul</h2>
+                    <p class="game-desc">A deep narrative-driven RPG set in a dystopian future. You can't play this here, but check out the stunning world-building and character progression details.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Action RPG</div>
+                        <div class="spec"><strong>Status:</strong> Coming Soon</div>
+                        <div class="spec"><strong>Platform:</strong> PC, Console</div>
+                        <div class="spec"><strong>Developer:</strong> Nexus Studios</div>
+                    </div>
+
+                    <button class="details-btn" onclick="app.showGameDetails('rpg')">✨ VIEW DETAILS</button>
+                </div>
+                
+                <div class="game-visual">
+                    <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=800&auto=format&fit=crop" alt="Cybernetic Soul Thumbnail" class="game-thumbnail">
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 6: Strategy -->
+        <section id="strategy" class="game-section theme-space reversed" data-game="strategy">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Strategy / Sci-Fi</span>
+                    <h2>Stellar Command</h2>
+                    <p class="game-desc">Command entire fleets across the galaxy in this grand strategy epic. Resource management, diplomacy, and tactical real-time fleet battles await.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> Grand Strategy</div>
+                        <div class="spec"><strong>Status:</strong> In Development</div>
+                        <div class="spec"><strong>Platform:</strong> PC Exclusive</div>
+                        <div class="spec"><strong>Developer:</strong> Void Interactive</div>
+                    </div>
+
+                    <button class="details-btn" onclick="app.showGameDetails('strategy')">✨ VIEW DETAILS</button>
+                </div>
+                
+                <div class="game-visual">
+                    <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=800&auto=format&fit=crop" alt="Stellar Command Thumbnail" class="game-thumbnail">
+                </div>
+            </div>
+        </section>
+
+        <!-- Game 7: Puzzle -->
+        <section id="puzzle" class="game-section theme-fantasy" data-game="puzzle">
+            <div class="section-container">
+                <div class="game-info">
+                    <span class="game-category">Puzzle / Mystery</span>
+                    <h2>Quantum Enigma</h2>
+                    <p class="game-desc">Bend reality and solve mind-melting puzzles in a gorgeous, surreal environment inspired by M.C. Escher and modern quantum physics.</p>
+                    
+                    <div class="specs-box">
+                        <div class="spec"><strong>Genre:</strong> First-Person Puzzle</div>
+                        <div class="spec"><strong>Status:</strong> Wishlist Now</div>
+                        <div class="spec"><strong>Platform:</strong> PS5, PC, VR</div>
+                        <div class="spec"><strong>Developer:</strong> Brainchild Games</div>
+                    </div>
+
+                    <button class="details-btn" onclick="app.showGameDetails('puzzle')">✨ VIEW DETAILS</button>
+                </div>
+                
+                <div class="game-visual">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop" alt="Quantum Enigma Thumbnail" class="game-thumbnail">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Game Details Modal -->
+    <div class="modal-overlay" id="gameModal" onclick="app.closeGameDetails(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="app.closeGameDetails()">×</button>
+            <div class="modal-hero" id="modalHero"></div>
+            <div class="modal-body">
+                <div class="modal-category" id="modalCategory"></div>
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="modal-desc" id="modalDesc"></p>
+                <div class="modal-features" id="modalFeatures">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Gaming Zone. Developed by Aryan.</p>
+        </div>
+    </footer>
+
+
+    <script src="games/sports.js"></script>
+    <script src="games/adventure.js"></script>
+    <script src="games/racing.js"></script>
+    <script src="games/fighting.js"></script>
+    <script src="games/shooter.js"></script>
+    <script src="games/breaker.js"></script>
+    <script src="games/survival.js"></script>
+    <script src="games/snake.js"></script>
+    <script src="games/flappy.js"></script>
+    <script src="games/tetris.js"></script>
+    <script src="games/airhockey.js"></script>
+    <script src="games/sniper.js"></script>
+    <script src="games/mines.js"></script>
+    <script src="games/memory.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
